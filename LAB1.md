@@ -9,19 +9,32 @@
 
 First go to the Environment Section and click on `Add a Environment` button and you will be redirect to the page where we can create new environment.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/2.png)
 
-Now we need to choose `Dev` in the checkbox as we are creating this environment as Dev and need to fill other details as well.
+Now we need to choose `Dev` in the checkbox for "Environment Type" as we are creating this environment as Dev and need to fill other details as well.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop)
+```
+Suggestions for Details:-
+Environment Name: Dev
+Select Cluster: Demo
+Select Namespace: Dev
+Vault Token: <Can Leave Empty>
+Sonar Token: <Can Leave Empty>
+```
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/3.png)
 
 After filling all the details click on `save changes` button. and you will see that you have created new environment.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/4.png)
+
+Now we can click on environment name that we have created and we can see that we are getting 2 options:
+1. ConfigMap
+2. Secrets 
 
 **NOTE: Follow the same steps to create `QA` Environment as well and in the end you should be having 2 environments.**
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/2.png)
 
 Here we have completed First step of our setup and now it's time to move for next step.
 
