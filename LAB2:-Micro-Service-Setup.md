@@ -354,19 +354,20 @@ Leave all values as default
 
 Now our Job is created for Deploy Docker Image.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/50.png)
-
 Let's deploy the image now to our cluster.
 
 Click on `Deploy` -> Choose the `Image Tag` -> Click on `Deploy`.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/51.png)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/50.png)
 
 Again Go to the "DEPLOY" under `HISTORY` section. And Check if your Deploy Job has been completed successfully.
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/52.png)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/51.png)
 
 We have successfully deployed our UI of application.
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/52.png)
+
 
 # Thank You
 
