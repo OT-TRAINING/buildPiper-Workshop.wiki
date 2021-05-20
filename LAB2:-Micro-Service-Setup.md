@@ -224,6 +224,8 @@ Image Name: {YOUR-TEAM-NAME}-app-dev/dev/dev   # This name will come automatical
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/35.png)
 
+Fill the required details for `CI Details` section and click on `Continue`.
+
 ```
 Language: JAVA
 CI Scope: NO
