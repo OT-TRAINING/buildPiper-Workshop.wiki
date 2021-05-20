@@ -190,7 +190,8 @@ We will be performing same steps as we performed for `Database Service` setup ex
 **Let's Start again and this time try it creating without following the steps mentioned here**
 
 ```
-
+As a first step, We need to go to the Services Section and click on `Create a Service` button.
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/33.png)
 
