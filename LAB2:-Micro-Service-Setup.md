@@ -3,9 +3,9 @@
 
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
-[Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
+- [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
 
-So it means that we will be having 2 docker images those we have to build & deploy separately and make sure these are connected with each other.
+It means that we will be having 2 docker images those we have to build & deploy separately and make sure these are connected with each other.
 
 As a first step, We need to go to the Services Section and click on `Create a Service` button.
 
@@ -177,7 +177,15 @@ Again Go to the "DEPLOY" under `HISTORY` section. And Check if your Deploy Job h
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/32.png)
 
+We have successfully deployed our MySQL database.
 
+***
+
+Now it's time when we have to setup another Service for our `Application UI` as well.
+
+We will be performing same steps as we performed for `Database Service` setup except this time we will be using `ConfigMap` that we added while creating our `DEV Environment`.
+
+**Let's Start again and this time try it creating without following the steps mentioned here**
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/33.png)
 
