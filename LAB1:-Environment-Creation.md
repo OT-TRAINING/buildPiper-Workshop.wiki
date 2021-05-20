@@ -77,6 +77,6 @@ Here we have completed First step of our setup and now it's time to move for nex
 
 
 
-![Next -> Lab 2](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup)
+[Next -> Lab 2](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup)
 
 
