@@ -1,7 +1,7 @@
 
 ## Micro-Service Setup
 
-For this lab we are having 2-tier application where one is for `app` and one is `database`
+For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
 [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
 
@@ -11,25 +11,83 @@ As a first step, We need to go to the Services Section and click on `Create a Se
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/10.png)
 
+Choose the Service Name that you want to have and click on `Save & Continue`.
+
+```
+Name of Your Service: {YOUR-TEAM-NAME}-dev
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/11.png)
+
+Now Select `Environment` and `User Group Access` that you want to give to the service and click on `Save & Continue`.
+
+```
+Environment: dev
+User Role Group: DEV
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/12.png)
 
+Now you are at Service Home Page where you can choose all the steps you want to perform on this service.
+
+It's time when we can start working with `Configure CI` part.
+
+Click on `Configure CI` button that is placed on center.
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/13.png)
+
+Fill the required details for `Source Details` section and click on `Continue`.
+
+```
+GIT URL: https://github.com/OT-TRAINING/buildPiper-Workshop.git
+Repo Credentials: <NOT REQUIRED>
+Click on LOAD BRANCHES and choose the "MAIN" branch.
+Dockerfile Path: ./Dockerfile.mysql
+Image Name: {YOUR-TEAM-NAME}-dev/dev/dev   # This name will come automatically 
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/14.png)
 
+Fill the required details for `CI Details` section and click on `Continue`.
+
+```
+Language: Other       #As this service is for MySQL DB
+CI Scope: NO
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/15.png)
+
+Fill the required details for `Env Variable` section and click on `Continue`.
+
+```
+We are leaving it default for now by setting it to no
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/16.png)
 
+Fill the required details for `Hooks` section and click on `Submit`.
+
+```
+We are leaving it default for now by setting it to no
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/17.png)
+
+Now your job is ready for building the Image.
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/18.png)
 
+Now Click on `Build` and After that again on `Build` to run the build job for Database service.
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/19.png)
 
+Click on `HISTORY`, if you want to see the status and logs of the Build Image Job.
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/20.png)
+
+As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
+
+So for Deploy the Image first we need to 
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/21.png)
 
