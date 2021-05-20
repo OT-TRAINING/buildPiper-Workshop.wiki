@@ -7,14 +7,16 @@ For this lab we are having 2-tier application where one is for `app` and one is 
 
 It means that we will be having 2 docker images those we have to build & deploy separately and make sure these are connected with each other.
 
+```
 As a first step, We need to go to the Services Section and click on `Create a Service` button.
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/10.png)
 
 Choose the Service Name that you want to have and click on `Save & Continue`.
 
 ```
-Name of Your Service: {YOUR-TEAM-NAME}-dev
+Name of Your Service: {YOUR-TEAM-NAME}-db-dev
 ```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/11.png)
@@ -43,7 +45,7 @@ GIT URL: https://github.com/OT-TRAINING/buildPiper-Workshop.git
 Repo Credentials: <NOT REQUIRED>
 Click on LOAD BRANCHES and choose the "MAIN" branch.
 Dockerfile Path: ./Dockerfile.mysql
-Image Name: {YOUR-TEAM-NAME}-dev/dev/dev   # This name will come automatically 
+Image Name: {YOUR-TEAM-NAME}-db-dev/dev/dev   # This name will come automatically 
 ```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/14.png)
@@ -94,9 +96,9 @@ To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform 
 Fill the Required Details for `Access Level` Section and click on `Continue`.
 
 ```
-Service Name: {YOUR-TEAM-NAME}-dev-dev-dev              # This name will come automatically 
-Image Name: {YOUR-TEAM-NAME}-dev/dev/dev                # This name will come automatically
-Deployment Name: {YOUR-TEAM-NAME}-dev-dev-dev           # This name will come automatically
+Service Name: {YOUR-TEAM-NAME}-db-dev-dev-dev              # This name will come automatically 
+Image Name: {YOUR-TEAM-NAME}-db-dev/dev/dev                # This name will come automatically
+Deployment Name: {YOUR-TEAM-NAME}-db-dev-dev-dev           # This name will come automatically
 Ingress Type: Choosing it as Private as it is Database
 Port: 3306
 ```
@@ -186,6 +188,9 @@ Now it's time when we have to setup another Service for our `Application UI` as 
 We will be performing same steps as we performed for `Database Service` setup except this time we will be using `ConfigMap` that we added while creating our `DEV Environment`.
 
 **Let's Start again and this time try it creating without following the steps mentioned here**
+
+```
+
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/33.png)
 
