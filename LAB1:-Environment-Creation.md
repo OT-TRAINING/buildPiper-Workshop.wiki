@@ -75,14 +75,8 @@ Location of file for Dev: "buildPiper-Workshop/config-qa/application.properties"
 
 Here we have completed First step of our setup and now it's time to move for next step.
 
-## Micro-Service Setup
-
-For this lab we are having 2-tier application where one is for `app` and one is `database`
-
-So it means that we will be having 2 docker images those we have to build & deploy separately and make sure these are connected with each other.
-
-As a first step, We need to go to the Services Section and click on `Create a Service` button.
 
 
+![Next -> Lab 2](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup)
 
 
