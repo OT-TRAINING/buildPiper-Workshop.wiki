@@ -11,7 +11,7 @@ First go to the Environment Section and click on `Add a Environment` button and 
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/2.png)
 
-Now we need to choose `Dev` in the checkbox for "Environment Type" as we are creating this environment as Dev and need to fill other details as well.
+Now we need to choose `Dev` in the checkbox for `"Environment Type"` as we are creating this environment as Dev and need to fill other details as well.
 
 ```
 Suggestions for Details:-
@@ -32,9 +32,46 @@ Now we can click on environment name that we have created and we can see that we
 1. ConfigMap
 2. Secrets 
 
-**NOTE: Follow the same steps to create `QA` Environment as well and in the end you should be having 2 environments.**
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/5.png)
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/2.png)
+For `DEV` environment, We will be creating `ConfigMap` where we will be storing our `application.properties` config file.
+
+You can follow the below steps to add the configmap:
+
+**Step 1:** Under `ConfigMap Details` section click on `Add ConfigMap` from right side.
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/6.png)
+
+**Step 2:** Now fill the required details of ConfigMap
+
+```
+Config Name: application-properties
+Key: application.properties
+Choose `File Upload` to upload the file.
+Location of file for Dev: "buildPiper-Workshop/config-dev/application.properties"
+```
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/7.png)
+
+**Step3:** Click on SAVE button and Yes this is that much simple to create one ConfigMap using BuildPiper.
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/8.png)
+
+**Step4:** Click on CONTINUE button and you will see that new ConfigMap has been generated.
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/9.png)
+
+**NOTE: Follow the same steps to create `QA` Environment as well and this time we will be creating `"SECRET"`. and in the end you should be having 2 environments.**
+
+```
+Environment Type: QA
+Config Name: application-properties
+Key: application.properties
+Choose `File Upload` to upload the file.
+Location of file for Dev: "buildPiper-Workshop/config-qa/application.properties"
+```
+
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/9.png)
 
 Here we have completed First step of our setup and now it's time to move for next step.
 
