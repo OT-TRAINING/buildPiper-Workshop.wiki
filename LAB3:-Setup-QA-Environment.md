@@ -197,7 +197,14 @@ We have successfully deployed our UI of application.
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/74.png)
 
+***
+
+## Now we need to perform same steps for our MySQL Database as well to deploy it on QA Ennvironment.
+
+Please try to perform this part of Lab on the basis of your learning. And feel free to ask questions if you are having any doubt.
+
 # Thank You
 
 # Happy Learning
 
+[Next -> Lab 4](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-Observability)
