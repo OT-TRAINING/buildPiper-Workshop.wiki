@@ -8,4 +8,4 @@
 - After admin's confirmation make sure you are receiving email having your password details on email address provided by you.
 - Make sure you are able to login into the BuildPiper Console and the Home page will look like below:
 
-![](https://github.com/OT-TRAINING/buildPiper-Workshop)
+![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/1.png)
