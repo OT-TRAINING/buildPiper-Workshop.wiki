@@ -87,31 +87,97 @@ Click on `HISTORY`, if you want to see the status and logs of the Build Image Jo
 
 As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
 
-So for Deploy the Image first we need to 
+To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform this task we will be do doing it using `BuildPiper-UI`. So click on `Continue` for BuildPiper-UI section.
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/21.png)
 
+Fill the Required Details for `Access Level` Section and click on `Continue`.
+
+```
+Service Name: {YOUR-TEAM-NAME}-dev-dev-dev              # This name will come automatically 
+Image Name: {YOUR-TEAM-NAME}-dev/dev/dev                # This name will come automatically
+Deployment Name: {YOUR-TEAM-NAME}-dev-dev-dev           # This name will come automatically
+Ingress Type: Choosing it as Private as it is Database
+Port: 3306
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/22.png)
+
+Fill the Required Details for `Request Quota` Section and click on `Continue`.
+
+```
+We will be updating values for Memory and CPU Quota.
+Request Memory Quota: 500
+Request CPU Quota: 500
+
+Leave other values as default
+````
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/23.png)
 
+Fill the Required Details for `Configuration & Secrets` Section and click on `Continue`.
+
+```
+Leave all values as default
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/24.png)
+
+Fill the Required Details for `Env variables` Section and click on `Continue`.
+
+```
+Leave all values as default
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/25.png)
 
+Fill the Required Details for `Node And Service Affinity` Section and click on `Continue`.
+
+```
+Leave all values as default
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/26.png)
+
+Fill the Required Details for `Liveness/Readiness` Section and click on `Continue`.
+
+```
+Leave all values as default
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/27.png)
 
+Fill the Required Details for `Lables/Annotations` Section and click on `Continue`.
+
+```
+Leave all values as default
+```
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/28.png)
+
+Fill the Required Details for `Hooks` Section and click on `Submit`.
+
+```
+Leave all values as default
+```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/29.png)
 
+Now our Job is created for Deploy Docker Image.
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/30.png)
+
+Let's deploy the image now to our cluster.
+
+Click on `Deploy` -> Choose the `Image Tag` -> Click on `Deploy`.
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/31.png)
 
+Again Go to the "DEPLOY" under `HISTORY` section. And Check if your Deploy Job has been completed successfully.
+
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/32.png)
+
+
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/33.png)
 
