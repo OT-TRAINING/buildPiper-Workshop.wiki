@@ -374,3 +374,5 @@ We have successfully deployed our UI of application.
 # Thank You
 
 # Happy Learning
+
+[Next -> Lab 3](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB3:-Setup-QA-Environment)
