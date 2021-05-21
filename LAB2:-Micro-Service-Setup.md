@@ -1,6 +1,20 @@
 
 # Micro-Service Setup
 
+**Different Sections of this LAB**
+
+- [Service Creation for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#service-creation-for-dev-database)
+
+     - [Build Pipeline for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-pipeline-for-dev-database)
+
+     - [Deploy Pipeline for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-pipeline-for-dev-database)
+
+- [Service Creation for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#service-creation-for-dev-application-ui)
+
+     - [Build Pipeline for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-pipeline-for-dev-application-ui)
+
+     - [Deploy Pipeline for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-pipeline-for-dev-application-ui)
+
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
 - [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
