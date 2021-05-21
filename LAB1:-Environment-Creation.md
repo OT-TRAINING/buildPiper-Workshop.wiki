@@ -3,7 +3,7 @@
 
 <p> We have divided labs into the different parts so that we can understand each part of the BuildPiper Tool. </p>
 
-<p> First I would suggest you to take a clone of repo and update the URL of the `spring.datasource.url` for `"config-dev/application.properties"` & `"config-qa/application.properties"` </p>
+First I would suggest you to take a clone of repo and update the URL of the `spring.datasource.url` for `"config-dev/application.properties"` & `"config-qa/application.properties"`.
 
 - [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
 
