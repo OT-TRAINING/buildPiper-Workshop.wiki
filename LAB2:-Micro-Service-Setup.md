@@ -189,7 +189,7 @@ We have successfully deployed our MySQL database.
 
 ***
 
-
+## Service Creation for Dev Application UI
 
 Now it's time when we have to setup another Service for our `Application UI` as well.
 
@@ -217,6 +217,8 @@ User Role Group: DEV
 Now you are at Service Home Page where you can choose all the steps you want to perform on this service.
 
 It's time when we can start working with `Configure CI` part.
+
+### BUILD Image Pipeline for Dev Application UI
 
 Click on `Configure CI` button that is placed on center.
 
@@ -268,6 +270,8 @@ Click on `HISTORY`, if you want to see the status and logs of the Build Image Jo
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/40.png)
 
 As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
+
+### Deploy Image Pipeline for Dev Application UI
 
 To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform this task we will be do doing it using `BuildPiper-UI`. So click on `Continue` for BuildPiper-UI section.
 
