@@ -5,15 +5,15 @@
 
 - [Service Creation for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#service-creation-for-dev-database)
 
-     - [Build Configuration for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-pipeline-for-dev-database)
+     - [Build Configuration for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-configuration-for-dev-database)
 
-     - [Deploy Configuration for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-pipeline-for-dev-database)
+     - [Deploy Configuration for Dev Database](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-configuration-for-dev-database)
 
 - [Service Creation for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#service-creation-for-dev-application-ui)
 
-     - [Build Configuration for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-pipeline-for-dev-application-ui)
+     - [Build Configuration for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#build-image-configuration-for-dev-application-ui)
 
-     - [Deploy Configuration for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-pipeline-for-dev-application-ui)
+     - [Deploy Configuration for Dev Application UI](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup#deploy-image-configuration-for-dev-application-ui)
 
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
@@ -48,7 +48,7 @@ User Role Group: DEV
 
 Now you are at Service Home Page where you can choose all the steps you want to perform on this service.
 
-### BUILD Image Pipeline for Dev Database
+### BUILD Image Configuration for Dev Database
 
 It's time when we can start working with `Configure CI` part.
 
@@ -107,7 +107,7 @@ Click on `HISTORY`, if you want to see the status and logs of the Build Image Jo
 
 As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
 
-### Deploy Image Pipeline for Dev Database
+### Deploy Image Configuration for Dev Database
 
 To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform this task we will be do doing it using `BuildPiper-UI`. So click on `Continue` for BuildPiper-UI section.
 
@@ -232,7 +232,7 @@ Now you are at Service Home Page where you can choose all the steps you want to 
 
 It's time when we can start working with `Configure CI` part.
 
-### BUILD Image Pipeline for Dev Application UI
+### BUILD Image Configuration for Dev Application UI
 
 Click on `Configure CI` button that is placed on center.
 
@@ -285,7 +285,7 @@ Click on `HISTORY`, if you want to see the status and logs of the Build Image Jo
 
 As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
 
-### Deploy Image Pipeline for Dev Application UI
+### Deploy Image Configuration for Dev Application UI
 
 To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform this task we will be do doing it using `BuildPiper-UI`. So click on `Continue` for BuildPiper-UI section.
 
