@@ -3,7 +3,16 @@
 
 <p> We have divided labs into the different parts so that we can understand each part of the BuildPiper Tool. </p>
 
+<p> First I would suggest you to take a clone of repo and update the URL of the `spring.datasource.url` for `"config-dev/application.properties"` & `"config-qa/application.properties"` </p>
+
 - [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
+
+```
+URL Shoul be:
+For config-dev/application.properties: jdbc:mysql://{YOUR_TEAM_NAME}-db-dev-dev-dev:3306/springbootdb
+For config-dev/application.properties: jdbc:mysql://{YOUR_TEAM_NAME}-db-dev-qa-qa:3306/springbootdb
+```
+**Above URL is basically a "{YOUR_SERVICE_NAME}:3306/databasename"**
 
 ## Environment Creation
 
