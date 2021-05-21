@@ -1,11 +1,13 @@
 
-## Micro-Service Setup
+# Micro-Service Setup
 
 For this lab we are having 2-tier application where one is for `app` and one is `database`.
 
 - [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
 
 It means that we will be having 2 docker images those we have to build & deploy separately and make sure these are connected with each other.
+
+## Service Creation for Dev Database
 
 ```
 As a first step In our Application Section , We need to go to the Services Section and click on `Add Service` button.
@@ -31,6 +33,8 @@ User Role Group: DEV
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/12.png)
 
 Now you are at Service Home Page where you can choose all the steps you want to perform on this service.
+
+### BUILD Image Pipeline for Dev Database
 
 It's time when we can start working with `Configure CI` part.
 
@@ -88,6 +92,8 @@ Click on `HISTORY`, if you want to see the status and logs of the Build Image Jo
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/20.png)
 
 As we saw that our Build Job completed successfully, Now we can move to create the Job for `Deploy` docker image.
+
+### Deploy Image Pipeline for Dev Database
 
 To Deploy the Image first we need to configure `DEPLOY DETAILS`. And to perform this task we will be do doing it using `BuildPiper-UI`. So click on `Continue` for BuildPiper-UI section.
 
@@ -182,6 +188,8 @@ Again Go to the "DEPLOY" under `HISTORY` section. And Check if your Deploy Job h
 We have successfully deployed our MySQL database.
 
 ***
+
+
 
 Now it's time when we have to setup another Service for our `Application UI` as well.
 
