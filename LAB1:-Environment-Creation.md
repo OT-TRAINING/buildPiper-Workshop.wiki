@@ -1,7 +1,9 @@
 
 # It's Time to start working on the Tool
 
-<p> We have divided this lab into the different parts so that we can understand each part of the BuildPiper Tool. </p>
+<p> We have divided labs into the different parts so that we can understand each part of the BuildPiper Tool. </p>
+
+- [Repo Link](https://github.com/OT-TRAINING/buildPiper-Workshop.git)
 
 ## Environment Creation
 
@@ -48,7 +50,7 @@ You can follow the below steps to add the configmap:
 Config Name: application-properties
 Key: application.properties
 Choose `File Upload` to upload the file.
-Location of file for Dev: "buildPiper-Workshop/config-dev/application.properties"
+Location of file for Dev: "config-dev/application.properties"
 ```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/7.png)
@@ -68,7 +70,7 @@ Environment Type: QA
 Config Name: application-properties
 Key: application.properties
 Choose `File Upload` to upload the file.
-Location of file for Dev: "buildPiper-Workshop/config-qa/application.properties"
+Location of file for Dev: "config-qa/application.properties"
 ```
 
 ![](https://github.com/OT-TRAINING/buildPiper-Workshop/blob/images/images/9.png)
