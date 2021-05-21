@@ -207,4 +207,4 @@ Please try to perform this part of Lab on the basis of your learning. And feel f
 
 # Happy Learning
 
-[Next -> Lab 4](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-Observability)
+[Next -> Lab 4](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-CD-Pipelines)
