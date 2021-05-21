@@ -5,7 +5,7 @@
 1. [LAB1: Environment-Creation](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB1:-Environment-Creation)
 2. [LAB2: Micro-Service-Setup](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB2:-Micro-Service-Setup)
 3. [LAB3: Setup-QA-Environment](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB3:-Setup-QA-Environment)
-4. [LAB4: CD Pipelines}(https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-CD-Pipelines)
+4. [LAB4: CD Pipelines](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-CD-Pipelines)
 
 **Feel Free to ask any question if anything is not clear in these LAB**
 
