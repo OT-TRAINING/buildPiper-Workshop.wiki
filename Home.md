@@ -31,7 +31,7 @@
 - LAB3: [Setup-QA-Environment](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB3:-Setup-QA-Environment)
 - LAB4: [CD Pipelines](https://github.com/OT-TRAINING/buildPiper-Workshop/wiki/LAB4:-CD-Pipelines)
 
-**Feel Free to ask any question if anything is not clear in these LAB**
+**Feel Free to ask any question if anything is not clear in these LABs**
 
 # Thank You
 
